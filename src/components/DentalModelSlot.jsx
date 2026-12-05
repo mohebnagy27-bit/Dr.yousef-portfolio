@@ -1,8 +1,8 @@
 import { useState } from 'react'
 
 const VIEWS = [
-  { id: 'pre', label: 'PRE' },
-  { id: 'post', label: 'POST' },
+  { id: 'pre', label: 'Design' },
+  // { id: 'post', label: 'Restoration' },
 ]
 
 // Paths in src/data/exocadCases.js are relative to the site root (the files live in /public).

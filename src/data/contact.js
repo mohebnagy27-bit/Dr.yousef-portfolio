@@ -1,21 +1,15 @@
-// ===== Contact details: the ONE place to edit =====
-// Leave a value empty ('') until it is final. An empty link stays on the Contact section
-// instead of going anywhere.
-
 export const contact = {
-  // Plain address, WITHOUT "mailto:" (it is added automatically). Example: 'name@example.com'
-  email: '',
 
-  // Full LinkedIn profile URL. Example: 'https://www.linkedin.com/in/your-profile'
-  linkedinUrl: '',
+  email: 'Ym0896337@gmail.com',
 
-  // Full WhatsApp URL. Example: 'https://wa.me/<country code and number, digits only>'
-  whatsappUrl: '',
+  tiktok: 'https://www.tiktok.com/@dryousefmahmoudshaaban?_r=1&_t=ZS-9ByTmdIfGPx',
+
+  instagram: 'https://www.instagram.com/dr.yousefmshaaban?jplx=aTRwamU3aHlxc3k3&utm_source=qr', 
+
+  facebook: 'https://www.facebook.com/share/1JJdmyY2nK/?mibextid=wwXIfr' 
 }
 
-// Footer credit: "Designed & Built by <name>". The name links to `url`.
-// Point it at your portfolio, LinkedIn, WhatsApp or anything else.
 export const footerCredit = {
   name: 'Nagy',
-  url: '',
+  url: 'https://www.instagram.com/webmy_13?lqvp=MWNpd2hic2xvdnczcg==',
 }

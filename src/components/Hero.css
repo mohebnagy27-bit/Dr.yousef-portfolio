@@ -22,6 +22,7 @@
 .hero__portrait {
   grid-column: 1 / span 6;
   margin: 0;
+  margin-left: 4%;
   justify-self: start;
   width: 100%;
   overflow: hidden;

@@ -1,8 +1,7 @@
 import './Hero.css'
 import { profile } from '../data/profile.js'
-
 export default function Hero() {
-  const { name, title, eyebrow, intro, portrait, links } = profile
+  const { name, title, eyebrow, intro, portrait } = profile
 
   return (
     <section className="hero" id="about" aria-labelledby="hero-name">
@@ -33,19 +32,6 @@ export default function Hero() {
           <p className="hero__intro reveal" style={{ '--i': 3 }}>
             {intro}
           </p>
-
-          {/* Slot for optional details / social links, added later */}
-          {links.length > 0 && (
-            <ul className="hero__links reveal" style={{ '--i': 4 }}>
-              {links.map((link) => (
-                <li key={link.href}>
-                  <a href={link.href} target="_blank" rel="noreferrer">
-                    {link.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          )}
         </div>
       </div>
     </section>
